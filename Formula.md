@@ -40,3 +40,5 @@ avg(.c.atrange(-5, 0)) # 表示1周和最新的收盘价在一起的平均值
 count1((.c.atrange(-59, 0) - .c.atrange(-60, -1))/.c.atrange(-60, -1) > 0.05) # 表示最近60天涨幅超过5%的天数
 
 ```
+
+更多函数详见代码：[src/src/analysis/math/calc.js](https://github.com/dna2knowledge/sdoke/blob/main/src/src/analysis/math/calc.js)
