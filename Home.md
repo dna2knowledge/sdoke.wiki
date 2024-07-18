@@ -1,4 +1,6 @@
 A tool for stock analysis and visualization
 
-- [Document 文档](./Sdoke-Document)
-- [Development 开发](./Sdoke-Development)
+一个股票分析和可视化工具
+
+- [文档 Document](./Sdoke-Document)
+- [开发 Development](./Sdoke-Development)
