@@ -1,4 +1,4 @@
 ### How to use
 
-- [Stock List CSV](../Stock-List-CSV)
-- [Formula](../Formula)
+- [Stock List CSV](./Stock-List-CSV)
+- [Formula](./Formula)
