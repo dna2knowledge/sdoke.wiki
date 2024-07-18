@@ -1,4 +1,4 @@
-### How to use
+### 如何使用 How to use
 
-- [Stock List CSV](./Stock-List-CSV)
-- [Formula](./Formula)
+- [股票列表CSV Stock List CSV](./Stock-List-CSV)
+- [公式 Formula](./Formula)
