@@ -41,4 +41,4 @@ count1((.c.atrange(-59, 0) - .c.atrange(-60, -1))/.c.atrange(-60, -1) > 0.05) # 
 
 ```
 
-更多函数详见代码：[src/src/analysis/math/calc.js](https://github.com/dna2knowledge/sdoke/blob/main/src/src/analysis/math/calc.js)
+更多函数详见代码：[src/src/analysis/math/calc.js](https://github.com/dna2knowledge/sdoke/blob/main/src/src/analysis/math/calc.js) `evaluateFuncCall`
